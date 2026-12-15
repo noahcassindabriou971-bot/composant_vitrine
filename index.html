@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mairie de Terre-de-Haut — Site officiel (Refonte R3.12)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Aller directement au contenu principal</a>
+
+  <!-- Barre d'information rapide -->
+  <div class="top-bar">
+    <div class="container top-bar__inner">
+      <p><strong>Mairie de Terre-de-Haut (97137)</strong> — Ouverte du lundi au vendredi de 8h30 à 12h00</p>
+      <a href="tel:0590995212" class="top-bar__phone">Tél : 05 90 99 52 12</a>
+    </div>
+  </div>
+
+  <!-- En-tête et navigation principale -->
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a href="#" class="brand" aria-label="Accueil - Mairie de Terre-de-Haut">
+        <span class="brand__badge" aria-hidden="true">97137</span>
+        <span class="brand__text">
+          <span class="brand__title">Terre-de-Haut</span>
+          <span class="brand__subtitle">Les Saintes • Guadeloupe</span>
+        </span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+        aria-label="Ouvrir le menu principal"
+      >
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+      </button>
+
+      <nav id="primary-nav" class="primary-nav" aria-label="Navigation principale">
+        <ul class="nav-list">
+          <li class="nav-item">
+            <button type="button" class="nav-link" aria-expanded="false" aria-controls="submenu-municipale">
+              Vie municipale
+            </button>
+            <ul id="submenu-municipale" class="submenu">
+              <li><a href="#demarches">La mairie &amp; Conseil municipal</a></li>
+              <li><a href="#demarches">Actes administratifs &amp; Délibérations</a></li>
+              <li><a href="#demarches">Tarifs municipaux &amp; Demandes d'AOT</a></li>
+              <li><a href="#urbanisme">Urbanisme &amp; PLU</a></li>
+              <li><a href="#demarches">Marchés publics &amp; CCAS</a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <button type="button" class="nav-link" aria-expanded="false" aria-controls="submenu-pratique">
+              Vie pratique
+            </button>
+            <ul id="submenu-pratique" class="submenu">
+              <li><a href="#acces-rapide">Numéros d'urgence &amp; France Services</a></li>
+              <li><a href="#acces-rapide">Santé : planning médecin &amp; défibrillateurs</a></li>
+              <li><a href="#environnement">Environnement &amp; Déchèterie</a></li>
+              <li><a href="#acces-rapide">Enfance, jeunesse &amp; Séniors</a></li>
+              <li><a href="#decouvrir">Transports (Bus TranSud) &amp; Wi-Fi public</a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <button type="button" class="nav-link" aria-expanded="false" aria-controls="submenu-economique">
+              Vie économique
+            </button>
+            <ul id="submenu-economique" class="submenu">
+              <li><a href="#actualites">Association des commerçants et artisans</a></li>
+              <li><a href="#actualites">Offres d'emploi locales</a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <button type="button" class="nav-link" aria-expanded="false" aria-controls="submenu-decouvrir">
+              Découvrir
+            </button>
+            <ul id="submenu-decouvrir" class="submenu">
+              <li><a href="#decouvrir">Histoire &amp; Plan de Terre-de-Haut</a></li>
+              <li><a href="#la-mer">La Mer, quais et mouillages</a></li>
+              <li><a href="#decouvrir">Circuits de randonnée &amp; Balades</a></li>
+              <li><a href="#decouvrir">Gastronomie &amp; Événements</a></li>
+            </ul>
+          </li>
+        </ul>
+
+        <form class="search-form" role="search">
+          <label for="site-search" class="visually-hidden">Rechercher sur le site</label>
+          <input type="search" id="site-search" name="q" placeholder="Démarche, horaire, bus...">
+          <button type="submit">Rechercher</button>
+        </form>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Bandeau d'accueil (Hero) -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero__content">
+        <span class="hero__eyebrow">Bienvenue aux Saintes</span>
+        <h1 id="hero-title">La commune de Terre-de-Haut vous souhaite la bienvenue</h1>
+        <p class="hero__lead">
+          Retrouvez vos démarches administratives, les horaires des services municipaux,
+          les informations maritimes et l'agenda de l'île en un clic.
+        </p>
+        <div class="hero__actions">
+          <a href="#demarches" class="btn btn--primary">Mes démarches en ligne</a>
+          <a href="#actualites" class="btn btn--secondary">Voir les actualités</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4 Accès rapides (Picto1-1 à 1-4 modernisés) -->
+    <section id="acces-rapide" class="quick-access" aria-labelledby="quick-access-title">
+      <div class="container">
+        <h2 id="quick-access-title" class="visually-hidden">Accès directs aux services</h2>
+        <div class="quick-grid">
+          <!-- Carte 1 : Les événements -->
+          <article class="quick-card">
+            <div class="quick-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                <line x1="16" y1="2" x2="16" y2="6"></line>
+                <line x1="8" y1="2" x2="8" y2="6"></line>
+                <line x1="3" y1="10" x2="21" y2="10"></line>
+              </svg>
+            </div>
+            <h3>Les événements</h3>
+            <p>L'agenda des prochains rendez-vous culturels, sportifs et festifs à ne pas manquer.</p>
+            <a href="#actualites" class="quick-card__link">Consulter l'agenda</a>
+          </article>
+
+          <!-- Carte 2 : En un clic -->
+          <article class="quick-card">
+            <div class="quick-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"></path>
+              </svg>
+            </div>
+            <h3>En un clic</h3>
+            <p>Numéros d'urgence, planning médical, défibrillateurs et contacts utiles sur l'île.</p>
+            <a href="#footer-contact" class="quick-card__link">Voir les coordonnées</a>
+          </article>
+
+          <!-- Carte 3 : Mes démarches -->
+          <article class="quick-card" id="demarches">
+            <div class="quick-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+                <line x1="16" y1="13" x2="8" y2="13"></line>
+                <line x1="16" y1="17" x2="8" y2="17"></line>
+                <polyline points="10 9 9 9 8 9"></polyline>
+              </svg>
+            </div>
+            <h3>Mes démarches</h3>
+            <p>Carte d'identité, passeport, état civil, listes électorales, inscription scolaire et CCAS.</p>
+            <a href="#urbanisme" class="quick-card__link">Accéder aux démarches</a>
+          </article>
+
+          <!-- Carte 4 : Environnement -->
+          <article class="quick-card" id="environnement">
+            <div class="quick-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"></path>
+                <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"></path>
+              </svg>
+            </div>
+            <h3>Environnement</h3>
+            <p>Calendrier de collecte des déchets, horaires de la déchèterie et préservation du littoral.</p>
+            <a href="#la-mer" class="quick-card__link">Infos environnement</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- À la une & Actualités de la commune (avec filtres JS) -->
+    <section id="actualites" class="section section--light" aria-labelledby="news-title">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-tag">Informations municipales</span>
+            <h2 id="news-title">À la une &amp; Actualités de la commune</h2>
+          </div>
+
+          <div class="filter-group" role="group" aria-label="Filtrer les actualités par catégorie">
+            <button type="button" class="filter-btn is-active" data-filter="all">Tout</button>
+            <button type="button" class="filter-btn" data-filter="services">Services</button>
+            <button type="filter-btn" class="filter-btn" data-filter="mer">Mer &amp; Littoral</button>
+            <button type="button" class="filter-btn" data-filter="vie-locale">Vie locale</button>
+          </div>
+        </div>
+
+        <div class="news-grid" id="news-list">
+          <article class="news-card news-card--featured" data-category="services">
+            <div class="news-card__meta">
+              <span class="badge badge--accent">À la une</span>
+              <time datetime="2026-12-10">Publié le 10/12/2026</time>
+            </div>
+            <h3>Point Justice Terre-de-Haut — Permanences du mois</h3>
+            <p>
+              Des permanences gratuites et confidentielles d'information juridique sont assurées
+              à la mairie pour accompagner les habitants dans leurs démarches.
+            </p>
+            <div class="news-card__footer">
+              <a href="#footer-contact" class="text-link">Prendre rendez-vous en mairie</a>
+              <button type="button" class="copy-link-btn" data-share-title="Point Justice Terre-de-Haut">
+                Copier le lien
+              </button>
+            </div>
+          </article>
+
+          <article class="news-card" data-category="mer">
+            <div class="news-card__meta">
+              <span class="badge">Mer &amp; Littoral</span>
+              <time datetime="2026-12-04">Publié le 04/12/2026</time>
+            </div>
+            <h3>Qualité des eaux de baignade &amp; mouillages</h3>
+            <p>
+              Consultez les dernières analyses sanitaires des plages et la réglementation en vigueur
+              concernant l'accès aux quais et les zones de mouillage.
+            </p>
+            <div class="news-card__footer">
+              <a href="#la-mer" class="text-link">En savoir plus</a>
+            </div>
+          </article>
+
+          <article class="news-card" data-category="vie-locale">
+            <div class="news-card__meta">
+              <span class="badge">Vie locale</span>
+              <time datetime="2026-11-28">Publié le 28/11/2026</time>
+            </div>
+            <h3>Horaires des navettes Bus TranSud</h3>
+            <p>
+              Retrouvez les horaires mis à jour de la desserte locale pour faciliter vos déplacements
+              entre le bourg, les plages et les quartiers de l'île.
+            </p>
+            <div class="news-card__footer">
+              <a href="#decouvrir" class="text-link">Consulter les horaires</a>
+            </div>
+          </article>
+        </div>
+        <p id="copy-feedback" class="sr-feedback" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <!-- Focus thématiques : La Mer & L'Urbanisme -->
+    <section class="section" aria-labelledby="themes-title">
+      <div class="container">
+        <h2 id="themes-title" class="visually-hidden">Dossiers thématiques</h2>
+        <div class="themes-grid">
+          <article id="la-mer" class="theme-panel theme-panel--sea">
+            <span class="section-tag section-tag--light">Espace maritime</span>
+            <h3>La Mer : baignade, quais et mouillages</h3>
+            <p>
+              Retrouvez les dernières analyses de la qualité des eaux de baignade réalisées par l'ARS,
+              ainsi que la réglementation des quais, du port et des zones de mouillage de Terre-de-Haut.
+            </p>
+            <a href="#actualites" class="btn btn--light">Consulter la réglementation maritime</a>
+          </article>
+
+          <article id="urbanisme" class="theme-panel theme-panel--urban">
+            <span class="section-tag">Cadre de vie</span>
+            <h3>L'urbanisme et vos travaux</h3>
+            <p>
+              Comment fonctionne notre service d'urbanisme, quelle est la réglementation applicable sur l'île
+              (PLU, carte PPRN), comment déclarer vos travaux ou demander une autorisation de voirie.
+            </p>
+            <a href="#footer-contact" class="btn btn--primary">Déclarer mes travaux</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Découvrir Terre-de-Haut -->
+    <section id="decouvrir" class="section section--light" aria-labelledby="discover-title">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-tag">Patrimoine &amp; Territoire</span>
+            <h2 id="discover-title">Découvrir Terre-de-Haut</h2>
+          </div>
+        </div>
+
+        <div class="discover-grid">
+          <article class="discover-card">
+            <h3>Histoire &amp; Patrimoine</h3>
+            <p>Explorez l'histoire maritime des Saintes, le Fort Napoléon et l'architecture traditionnelle.</p>
+          </article>
+          <article class="discover-card">
+            <h3>Circuits de randonnée</h3>
+            <p>Parcourez les sentiers balisés, le Chameau et les points de vue panoramiques de l'île.</p>
+          </article>
+          <article class="discover-card">
+            <h3>Gastronomie saintoise</h3>
+            <p>Découvrez les spécialités locales emblématiques, dont les célèbres tourments d'amour.</p>
+          </article>
+          <article class="discover-card">
+            <h3>Plan &amp; Wi-Fi public</h3>
+            <p>Repérez les places, aires de jeux, points d'accès Wi-Fi gratuit et arrêts Bus TranSud.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Pied de page structuré -->
+  <footer id="footer-contact" class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <h2 class="footer-title">Mairie de Terre-de-Haut</h2>
+        <address class="footer-address">
+          1 Place Manyenne<br>
+          97137 Terre-de-Haut — Guadeloupe<br>
+          Tél : <a href="tel:0590995212">05 90 99 52 12</a>
+        </address>
+        <p class="footer-hours">
+          <strong>Horaires d'ouverture :</strong><br>
+          Du lundi au vendredi : 8h30 – 12h00<br>
+          Fermée le week-end
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h2 class="footer-title">Vie municipale</h2>
+        <ul class="footer-links">
+          <li><a href="#demarches">Conseil municipal &amp; Commissions</a></li>
+          <li><a href="#demarches">Délibérations &amp; Arrêtés</a></li>
+          <li><a href="#demarches">Documents budgétaires</a></li>
+          <li><a href="#urbanisme">Plan Local d'Urbanisme (PLU)</a></li>
+          <li><a href="#demarches">Marchés publics</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h2 class="footer-title">Vie pratique</h2>
+        <ul class="footer-links">
+          <li><a href="#acces-rapide">Numéros d'urgence &amp; Santé</a></li>
+          <li><a href="#acces-rapide">France Services &amp; CCAS</a></li>
+          <li><a href="#environnement">Gestion des déchets &amp; Déchèterie</a></li>
+          <li><a href="#decouvrir">Bus TranSud &amp; Wi-Fi public</a></li>
+          <li><a href="#decouvrir">Associations &amp; Sports</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom__inner">
+        <p>© 2026 Commune de Terre-de-Haut — Prototype d'intégration (R3.12)</p>
+        <ul class="legal-links">
+          <li><a href="#">Mentions légales</a></li>
+          <li><a href="#">Accessibilité : partiellement conforme</a></li>
+          <li><a href="#">Plan du site</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
