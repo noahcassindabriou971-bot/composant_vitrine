@@ -1,6 +1,6 @@
 # Page d'accueil modernisée — Mairie de Terre-de-Haut (Collectivité territoriale)
 
-Démo en ligne : [Insérer l'URL de ton hébergement en ligne]
+Démo en ligne : https://noahcassindabriou971-bot.github.io/composant_vitrine/
 
 ## Contexte
 Dans le cadre de mon alternance au sein de la Mairie de Terre-de-Haut (97137), j'ai identifié le besoin de moderniser et clarifier la page d'accueil du site municipal (`mairiedeterredehaut.fr`). L'existant présentait une arborescence surchargée avec des doublons de navigation, des zones de contenu vides (*« Aucune donnée »*), du texte factice (*Lorem ipsum*) dans la rubrique *La Mer*, ainsi que des défauts d'ergonomie sur mobile et d'accessibilité clavier. L'objectif de ce composant vitrine est de proposer aux habitants et visiteurs un accès direct, lisible et accessible aux services essentiels de l'île (horaires, démarches, urgences, actualités et informations maritimes).
